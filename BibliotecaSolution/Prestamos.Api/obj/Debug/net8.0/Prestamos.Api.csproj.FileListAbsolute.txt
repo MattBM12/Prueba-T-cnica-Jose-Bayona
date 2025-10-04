@@ -1,0 +1,6 @@
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Api\obj\Debug\net8.0\Prestamos.Api.csproj.AssemblyReference.cache
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Api\obj\Debug\net8.0\Prestamos.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Api\obj\Debug\net8.0\Prestamos.Api.AssemblyInfoInputs.cache
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Api\obj\Debug\net8.0\Prestamos.Api.AssemblyInfo.cs
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Api\obj\Debug\net8.0\Prestamos.Api.csproj.CoreCompileInputs.cache
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Api\obj\Debug\net8.0\Prestamos.Api.MvcApplicationPartsAssemblyInfo.cache

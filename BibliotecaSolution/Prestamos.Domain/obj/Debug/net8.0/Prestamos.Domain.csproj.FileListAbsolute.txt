@@ -1,0 +1,4 @@
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Domain\obj\Debug\net8.0\Prestamos.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Domain\obj\Debug\net8.0\Prestamos.Domain.AssemblyInfoInputs.cache
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Domain\obj\Debug\net8.0\Prestamos.Domain.AssemblyInfo.cs
+D:\Jose Bayona\BibliotecaSolution\Prestamos.Domain\obj\Debug\net8.0\Prestamos.Domain.csproj.CoreCompileInputs.cache
